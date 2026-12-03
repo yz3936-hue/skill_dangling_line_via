@@ -1,0 +1,2 @@
+Static checks passed: ASCII source balance; 64 CP950 text rows; NET labels; unchanged forms except text; popup scope cleanup; DONE/CANCEL do not close or modify transactions; mutation/Undo/pick/manual-edit algorithms unchanged.
+Not executed in Allegro. Runtime popup behavior and keyboard events require verification on your version.

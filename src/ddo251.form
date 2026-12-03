@@ -1,0 +1,118 @@
+FILE_TYPE=FORM_DEFN VERSION=2
+FORM
+FIXED
+PORT 120 65
+HEADER "殘線段與多餘過孔清理"
+TILE
+TEXT "NET | VIA | Location | Layer | #  (刪除 /換NET 立即生效)"
+FLOC 2 1
+ENDTEXT
+TABSET objects
+FLOC 2 3
+FSIZE 116 44
+TAB "懸空線段"
+FIELD lines
+FLOC 2 2
+LIST "" 111 18
+ENDFIELD
+FIELD lineDelete
+FLOC 2 35
+MENUBUTTON "刪除線段" 24 3
+ENDFIELD
+FIELD allLines
+FLOC 29 35
+MENUBUTTON "刪除全部線段" 24 3
+ENDFIELD
+FIELD autoNext
+FLOC 2 40
+CHECKLIST "刪除後自動選取並定位下一筆"
+ENDFIELD
+ENDTAB
+TAB "懸空過孔"
+FIELD vias
+FLOC 2 2
+LIST "" 111 18
+ENDFIELD
+FIELD viaDelete
+FLOC 2 29
+MENUBUTTON "刪除過孔" 24 3
+ENDFIELD
+FIELD pickNet
+FLOC 29 29
+MENUBUTTON "選取目標NET" 24 3
+ENDFIELD
+FIELD changeNet
+FLOC 56 29
+MENUBUTTON "更換NET" 22 3
+ENDFIELD
+TEXT "目標NET："
+FLOC 2 33
+ENDTEXT
+FIELD targetNet
+FLOC 16 33
+STRFILLIN 93 255
+ENDFIELD
+TEXT "刪除：選取清單中的過孔，再按「刪除過孔」。"
+FLOC 2 37
+ENDTEXT
+TEXT "換NET：選過孔 → 選取目標NET → 點圖面物件 → 更換NET。"
+FLOC 2 39
+ENDTEXT
+TEXT "目標物件：圖面上具有目標NET的銅箔／走線／過孔／接腳。"
+FLOC 2 41
+ENDTEXT
+ENDTAB
+ENDTABSET
+TEXT "已處理過孔先移出清單；重新開啟或返回清理時再檢查。"
+FLOC 2 50
+ENDTEXT
+TEXT "狀態："
+FLOC 2 48
+ENDTEXT
+TEXT
+FLOC 11 48
+INFO result 104
+ENDTEXT
+FIELD undo
+FLOC 2 52
+MENUBUTTON "復原上一步" 15 3
+ENDFIELD
+FIELD keep
+FLOC 34 52
+MENUBUTTON "關閉並保留" 20 3
+ENDFIELD
+FIELD cancel
+FLOC 65 52
+MENUBUTTON "取消本輪" 20 3
+ENDFIELD
+TEXT "手動編輯會保留本輪修改並結束本輪復原；不會自動存檔。"
+FLOC 2 56
+ENDTEXT
+FIELD manual
+FLOC 2 59
+MENUBUTTON "手動編輯" 20 3
+ENDFIELD
+TEXT "走線完成後，按「返回清理」重新檢查。"
+FLOC 26 60
+ENDTEXT
+TEXT "Phison PCB Layout Property by Victor Hsieh"
+FLOC 76 63
+ENDTEXT
+FLEXMODE EdgeGravity
+FLEX objects 0 0 1 1
+FLEX lines 0 0 1 1
+FLEX vias 0 0 1 1
+FLEX lineDelete 0 1 0 0
+FLEX allLines 0 1 0 0
+FLEX autoNext 0 1 0 0
+FLEX viaDelete 0 1 0 0
+FLEX pickNet 0 1 0 0
+FLEX changeNet 0 1 0 0
+FLEX targetNet 0 1 1 0
+FLEX result 0 1 1 0
+FLEX undo 0 1 0 0
+FLEX keep 0 1 0 0
+FLEX cancel 0 1 0 0
+FLEX manual 0 1 0 0
+ENDTILE
+ENDFORM

@@ -1,0 +1,5 @@
+src/*.form -text
+src/ddo251_zh.txt -text
+*.pptx binary
+*.zip binary
+*.png binary

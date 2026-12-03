@@ -1,0 +1,55 @@
+FILE_TYPE=FORM_DEFN VERSION=2
+FORM
+FIXED
+PORT 120 58
+HEADER "手動編輯－待重新檢查"
+TILE
+TEXT "此為舊清單，僅供參考；不可定位、刪除或更換NET。"
+FLOC 2 1
+ENDTEXT
+TABSET objects
+FLOC 2 3
+FSIZE 116 35
+TAB "懸空線段（待重新檢查）"
+FIELD lines
+FLOC 2 2
+LIST "" 111 18
+ENDFIELD
+ENDTAB
+TAB "懸空過孔（待重新檢查）"
+FIELD vias
+FLOC 2 2
+LIST "" 111 18
+ENDFIELD
+ENDTAB
+ENDTABSET
+TEXT
+FLOC 2 40
+INFO pauseStatus 114
+ENDTEXT
+TEXT "可使用原生走線／刪除；完成後請先按右鍵 Done 結束指令。"
+FLOC 2 43
+ENDTEXT
+TEXT "返回後重新產生報表；新一輪的復原與取消只影響新一輪。"
+FLOC 2 46
+ENDTEXT
+TEXT "關閉此清單不會還原先前保留的修改或手動走線。"
+FLOC 2 49
+ENDTEXT
+FIELD resume
+FLOC 2 52
+MENUBUTTON "返回清理" 24 3
+ENDFIELD
+FIELD closePause
+FLOC 61 52
+MENUBUTTON "關閉參考清單" 24 3
+ENDFIELD
+FLEXMODE EdgeGravity
+FLEX objects 0 0 1 1
+FLEX lines 0 0 1 1
+FLEX vias 0 0 1 1
+FLEX pauseStatus 0 1 1 0
+FLEX resume 0 1 0 0
+FLEX closePause 1 1 0 0
+ENDTILE
+ENDFORM
